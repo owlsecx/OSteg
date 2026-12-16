@@ -47,7 +47,6 @@ OSteg is a professional steganography suite for hiding and recovering data acros
 
 ```bash
 ./OSteg
-./OSteg --help
 ```
 
 ---
