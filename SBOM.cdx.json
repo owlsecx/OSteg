@@ -4,7 +4,7 @@
   "serialNumber": "urn:uuid:cad3a7fa-b27d-4440-9cef-548623380700",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-23T23:41:05Z",
+    "timestamp": "2026-12-19T14:37:29Z",
     "tools": [
       {
         "vendor": "Owlsec LLC",
@@ -38,7 +38,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "2c2a089dfbccb1951ad41b717fa68757d6ddc855832aed5521515dd49083ad5a"
+          "content": "68e84cd9c5f281c046293e23ec5b154eccf97f8b34c6fb2ff8dd1cfa757d43b3"
         }
       ],
       "properties": [
@@ -48,43 +48,20 @@
         },
         {
           "name": "owlsec:binary-size",
-          "value": "40781752"
+          "value": "38745176"
         },
         {
           "name": "owlsec:source-available",
           "value": "false"
+        },
+        {
+          "name": "owlsec:release",
+          "value": "v1.0.1"
         }
       ]
     }
   },
   "components": [
-    {
-      "type": "library",
-      "name": "cffi",
-      "licenses": [
-        {
-          "license": {
-            "name": "MIT-0"
-          }
-        }
-      ],
-      "scope": "required",
-      "purl": "pkg:pypi/cffi"
-    },
-    {
-      "type": "library",
-      "name": "cryptography",
-      "licenses": [
-        {
-          "license": {
-            "name": "Apache-2.0 / BSD-3-Clause"
-          }
-        }
-      ],
-      "scope": "required",
-      "version": "50.0.2",
-      "purl": "pkg:pypi/cryptography@50.0.2"
-    },
     {
       "type": "library",
       "name": "numpy",
@@ -110,7 +87,8 @@
         }
       ],
       "scope": "required",
-      "purl": "pkg:pypi/packaging"
+      "version": "26.4",
+      "purl": "pkg:pypi/packaging@26.4"
     },
     {
       "type": "library",
@@ -123,7 +101,8 @@
         }
       ],
       "scope": "required",
-      "purl": "pkg:pypi/piexif"
+      "version": "1.1.3",
+      "purl": "pkg:pypi/piexif@1.1.3"
     },
     {
       "type": "library",
@@ -131,25 +110,13 @@
       "licenses": [
         {
           "license": {
-            "id": "MIT-CMU"
+            "name": "MIT-CMU"
           }
         }
       ],
       "scope": "required",
-      "purl": "pkg:pypi/pillow"
-    },
-    {
-      "type": "library",
-      "name": "pycparser",
-      "licenses": [
-        {
-          "license": {
-            "id": "BSD-3-Clause"
-          }
-        }
-      ],
-      "scope": "required",
-      "purl": "pkg:pypi/pycparser"
+      "version": "13.0.0",
+      "purl": "pkg:pypi/pillow@13.0.0"
     },
     {
       "type": "library",
@@ -157,12 +124,13 @@
       "licenses": [
         {
           "license": {
-            "name": "BSD-2-Clause / Public Domain"
+            "name": "BSD-2-Clause AND Unlicense"
           }
         }
       ],
       "scope": "required",
-      "purl": "pkg:pypi/pycryptodome"
+      "version": "4.8.0",
+      "purl": "pkg:pypi/pycryptodome@4.8.0"
     },
     {
       "type": "library",
@@ -175,7 +143,8 @@
         }
       ],
       "scope": "required",
-      "purl": "pkg:pypi/pypdf"
+      "version": "7.4.2",
+      "purl": "pkg:pypi/pypdf@7.4.2"
     },
     {
       "type": "library",
@@ -188,26 +157,64 @@
         }
       ],
       "scope": "required",
-      "version": "66.1.1",
-      "purl": "pkg:pypi/setuptools@66.1.1"
-    },
-    {
-      "type": "library",
-      "name": "sitecustomize",
-      "licenses": [
-        {
-          "license": {
-            "name": "-"
-          }
-        }
-      ],
-      "scope": "required",
-      "purl": "pkg:pypi/sitecustomize",
-      "description": "PyInstaller configuration file, not a library"
+      "version": "79.0.1",
+      "purl": "pkg:pypi/setuptools@79.0.1"
     },
     {
       "type": "library",
       "name": "_ARC4.abi3.so",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "See the corresponding Debian source package"
+          }
+        }
+      ],
+      "description": "Shared library from Debian, bundled by PyInstaller"
+    },
+    {
+      "type": "library",
+      "name": "_argon2_core.abi3.so",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "See the corresponding Debian source package"
+          }
+        }
+      ],
+      "description": "Shared library from Debian, bundled by PyInstaller"
+    },
+    {
+      "type": "library",
+      "name": "_ascon.abi3.so",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "See the corresponding Debian source package"
+          }
+        }
+      ],
+      "description": "Shared library from Debian, bundled by PyInstaller"
+    },
+    {
+      "type": "library",
+      "name": "_avif.cpython-311-x86_64-linux-gnu.so",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "See the corresponding Debian source package"
+          }
+        }
+      ],
+      "description": "Shared library from Debian, bundled by PyInstaller"
+    },
+    {
+      "type": "library",
+      "name": "_base64.abi3.so",
       "scope": "required",
       "licenses": [
         {
@@ -246,189 +253,7 @@
     },
     {
       "type": "library",
-      "name": "_MD2.abi3.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_MD4.abi3.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_MD5.abi3.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_RIPEMD160.abi3.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_SHA1.abi3.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_SHA224.abi3.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_SHA256.abi3.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_SHA384.abi3.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_SHA512.abi3.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_Salsa20.abi3.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_asyncio.cpython-311-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_avif.cpython-311-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
       "name": "_bounded_integers.cpython-311-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_bz2.cpython-311-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_cffi_backend.cpython-311-x86_64-linux-gnu.so",
       "scope": "required",
       "licenses": [
         {
@@ -454,98 +279,7 @@
     },
     {
       "type": "library",
-      "name": "_codecs_cn.cpython-311-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_codecs_hk.cpython-311-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_codecs_iso2022.cpython-311-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_codecs_jp.cpython-311-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_codecs_kr.cpython-311-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_codecs_tw.cpython-311-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
       "name": "_common.cpython-311-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_contextvars.cpython-311-x86_64-linux-gnu.so",
       "scope": "required",
       "licenses": [
         {
@@ -571,19 +305,6 @@
     },
     {
       "type": "library",
-      "name": "_ctypes.cpython-311-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
       "name": "_curve25519.abi3.so",
       "scope": "required",
       "licenses": [
@@ -597,7 +318,7 @@
     },
     {
       "type": "library",
-      "name": "_curve448.abi3.so",
+      "name": "_ec_nat.abi3.so",
       "scope": "required",
       "licenses": [
         {
@@ -610,20 +331,7 @@
     },
     {
       "type": "library",
-      "name": "_decimal.cpython-311-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_ec_ws.abi3.so",
+      "name": "_ec_nat_bmi2_adx.abi3.so",
       "scope": "required",
       "licenses": [
         {
@@ -637,19 +345,6 @@
     {
       "type": "library",
       "name": "_ed25519.abi3.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_ed448.abi3.so",
       "scope": "required",
       "licenses": [
         {
@@ -701,19 +396,6 @@
     },
     {
       "type": "library",
-      "name": "_hashlib.cpython-311-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
       "name": "_imaging.cpython-311-x86_64-linux-gnu.so",
       "scope": "required",
       "licenses": [
@@ -740,19 +422,6 @@
     },
     {
       "type": "library",
-      "name": "_imagingmath.cpython-311-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
       "name": "_imagingtk.cpython-311-x86_64-linux-gnu.so",
       "scope": "required",
       "licenses": [
@@ -766,7 +435,7 @@
     },
     {
       "type": "library",
-      "name": "_json.cpython-311-x86_64-linux-gnu.so",
+      "name": "_k12.abi3.so",
       "scope": "required",
       "licenses": [
         {
@@ -792,7 +461,7 @@
     },
     {
       "type": "library",
-      "name": "_lzma.cpython-311-x86_64-linux-gnu.so",
+      "name": "_MD2.abi3.so",
       "scope": "required",
       "licenses": [
         {
@@ -805,7 +474,46 @@
     },
     {
       "type": "library",
-      "name": "_modexp.abi3.so",
+      "name": "_MD4.abi3.so",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "See the corresponding Debian source package"
+          }
+        }
+      ],
+      "description": "Shared library from Debian, bundled by PyInstaller"
+    },
+    {
+      "type": "library",
+      "name": "_MD5.abi3.so",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "See the corresponding Debian source package"
+          }
+        }
+      ],
+      "description": "Shared library from Debian, bundled by PyInstaller"
+    },
+    {
+      "type": "library",
+      "name": "_mldsa.abi3.so",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "See the corresponding Debian source package"
+          }
+        }
+      ],
+      "description": "Shared library from Debian, bundled by PyInstaller"
+    },
+    {
+      "type": "library",
+      "name": "_mlkem.abi3.so",
       "scope": "required",
       "licenses": [
         {
@@ -857,7 +565,7 @@
     },
     {
       "type": "library",
-      "name": "_multibytecodec.cpython-311-x86_64-linux-gnu.so",
+      "name": "_nat.abi3.so",
       "scope": "required",
       "licenses": [
         {
@@ -870,7 +578,7 @@
     },
     {
       "type": "library",
-      "name": "_multiprocessing.cpython-311-x86_64-linux-gnu.so",
+      "name": "_nat_bmi2_adx.abi3.so",
       "scope": "required",
       "licenses": [
         {
@@ -948,7 +656,7 @@
     },
     {
       "type": "library",
-      "name": "_posixshmem.cpython-311-x86_64-linux-gnu.so",
+      "name": "_raw_aegis.abi3.so",
       "scope": "required",
       "licenses": [
         {
@@ -961,7 +669,7 @@
     },
     {
       "type": "library",
-      "name": "_queue.cpython-311-x86_64-linux-gnu.so",
+      "name": "_raw_aegis_aesni.abi3.so",
       "scope": "required",
       "licenses": [
         {
@@ -1001,6 +709,19 @@
     {
       "type": "library",
       "name": "_raw_arc2.abi3.so",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "See the corresponding Debian source package"
+          }
+        }
+      ],
+      "description": "Shared library from Debian, bundled by PyInstaller"
+    },
+    {
+      "type": "library",
+      "name": "_raw_ascon.abi3.so",
       "scope": "required",
       "licenses": [
         {
@@ -1156,7 +877,33 @@
     },
     {
       "type": "library",
-      "name": "_rust.abi3.so",
+      "name": "_raw_xts.abi3.so",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "See the corresponding Debian source package"
+          }
+        }
+      ],
+      "description": "Shared library from Debian, bundled by PyInstaller"
+    },
+    {
+      "type": "library",
+      "name": "_RIPEMD160.abi3.so",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "See the corresponding Debian source package"
+          }
+        }
+      ],
+      "description": "Shared library from Debian, bundled by PyInstaller"
+    },
+    {
+      "type": "library",
+      "name": "_Salsa20.abi3.so",
       "scope": "required",
       "licenses": [
         {
@@ -1195,7 +942,111 @@
     },
     {
       "type": "library",
-      "name": "_ssl.cpython-311-x86_64-linux-gnu.so",
+      "name": "_SHA1.abi3.so",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "See the corresponding Debian source package"
+          }
+        }
+      ],
+      "description": "Shared library from Debian, bundled by PyInstaller"
+    },
+    {
+      "type": "library",
+      "name": "_SHA224.abi3.so",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "See the corresponding Debian source package"
+          }
+        }
+      ],
+      "description": "Shared library from Debian, bundled by PyInstaller"
+    },
+    {
+      "type": "library",
+      "name": "_SHA224_shani.abi3.so",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "See the corresponding Debian source package"
+          }
+        }
+      ],
+      "description": "Shared library from Debian, bundled by PyInstaller"
+    },
+    {
+      "type": "library",
+      "name": "_SHA256.abi3.so",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "See the corresponding Debian source package"
+          }
+        }
+      ],
+      "description": "Shared library from Debian, bundled by PyInstaller"
+    },
+    {
+      "type": "library",
+      "name": "_SHA256_shani.abi3.so",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "See the corresponding Debian source package"
+          }
+        }
+      ],
+      "description": "Shared library from Debian, bundled by PyInstaller"
+    },
+    {
+      "type": "library",
+      "name": "_SHA384.abi3.so",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "See the corresponding Debian source package"
+          }
+        }
+      ],
+      "description": "Shared library from Debian, bundled by PyInstaller"
+    },
+    {
+      "type": "library",
+      "name": "_SHA512.abi3.so",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "See the corresponding Debian source package"
+          }
+        }
+      ],
+      "description": "Shared library from Debian, bundled by PyInstaller"
+    },
+    {
+      "type": "library",
+      "name": "_slhdsa.abi3.so",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "See the corresponding Debian source package"
+          }
+        }
+      ],
+      "description": "Shared library from Debian, bundled by PyInstaller"
+    },
+    {
+      "type": "library",
+      "name": "_slhdsa_shani.abi3.so",
       "scope": "required",
       "licenses": [
         {
@@ -1221,33 +1072,7 @@
     },
     {
       "type": "library",
-      "name": "_typing.cpython-311-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
       "name": "_umath_linalg.cpython-311-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_uuid.cpython-311-x86_64-linux-gnu.so",
       "scope": "required",
       "licenses": [
         {
@@ -1286,72 +1111,7 @@
     },
     {
       "type": "library",
-      "name": "libXau-154567c4.so.6.0.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libavif-8a7f9d56.so.16.4.2",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libbz2.so.1.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libcrypto.so.3",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libexpat.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libffi.so.8",
+      "name": "libavif-c6062d5f.so.16.4.2",
       "scope": "required",
       "licenses": [
         {
@@ -1390,7 +1150,7 @@
     },
     {
       "type": "library",
-      "name": "libjpeg-31e2ca52.so.62.4.0",
+      "name": "libjpeg-6dc8d115.so.62.4.0",
       "scope": "required",
       "licenses": [
         {
@@ -1403,7 +1163,7 @@
     },
     {
       "type": "library",
-      "name": "liblcms2-dade1fbf.so.2.0.19",
+      "name": "liblcms2-88eaba2f.so.2.0.19",
       "scope": "required",
       "licenses": [
         {
@@ -1416,7 +1176,7 @@
     },
     {
       "type": "library",
-      "name": "liblzma-2be87c3e.so.5.8.3",
+      "name": "liblzma-de26b416.so.5.8.4",
       "scope": "required",
       "licenses": [
         {
@@ -1429,20 +1189,7 @@
     },
     {
       "type": "library",
-      "name": "liblzma.so.5",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopenjp2-b07f72ad.so.2.5.4",
+      "name": "libopenjp2-e530e1bf.so.2.5.4",
       "scope": "required",
       "licenses": [
         {
@@ -1481,19 +1228,6 @@
     },
     {
       "type": "library",
-      "name": "libreadline.so.8",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
       "name": "libscipy_openblas64_-32a4b2a6.so",
       "scope": "required",
       "licenses": [
@@ -1520,19 +1254,6 @@
     },
     {
       "type": "library",
-      "name": "libssl.so.3",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
       "name": "libstdc++.so.6",
       "scope": "required",
       "licenses": [
@@ -1546,33 +1267,7 @@
     },
     {
       "type": "library",
-      "name": "libtiff-fc87e79d.so.6.2.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libtinfo.so.6",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libuuid.so.1",
+      "name": "libtiff-20b7e810.so.6.3.0",
       "scope": "required",
       "licenses": [
         {
@@ -1624,7 +1319,20 @@
     },
     {
       "type": "library",
-      "name": "libxcb-ad31f5a3.so.1.1.0",
+      "name": "libXau-154567c4.so.6.0.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "See the corresponding Debian source package"
+          }
+        }
+      ],
+      "description": "Shared library from Debian, bundled by PyInstaller"
+    },
+    {
+      "type": "library",
+      "name": "libxcb-9065bb12.so.1.1.0",
       "scope": "required",
       "licenses": [
         {
@@ -1650,20 +1358,7 @@
     },
     {
       "type": "library",
-      "name": "libzstd-44be1190.so.1.5.7",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "mmap.cpython-311-x86_64-linux-gnu.so",
+      "name": "libzstd-40ad5e7e.so.1.5.7",
       "scope": "required",
       "licenses": [
         {
@@ -1677,45 +1372,6 @@
     {
       "type": "library",
       "name": "mtrand.cpython-311-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "readline.cpython-311-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "resource.cpython-311-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "termios.cpython-311-x86_64-linux-gnu.so",
       "scope": "required",
       "licenses": [
         {
