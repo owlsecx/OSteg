@@ -1,0 +1,13 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OSteg
+GenericName=Steganography Forensics Suite
+Comment=Defensive steganalysis: detect/extract LSB image, WAV, PDF, EXIF, zero-width and whitespace stego (authorized use)
+Exec=x-terminal-emulator -e bash -c "sudo /usr/bin/OSteg; echo; read -n1 -r -p 'Press any key to close...'"
+Icon=/usr/share/icons/Owl.png
+Terminal=false
+Categories=OCipher;
+Keywords=OSteg;owlsec;stego;steganalysis;forensics;lsb;
+StartupNotify=true
