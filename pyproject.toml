@@ -8,7 +8,7 @@ version = "1.0"
 description = "Steganography suite for hiding and recovering data across images, audio, documents and text — LSB image, WAV audio, PDF metadata, EXIF, zero-width and whitespace techniques, with optional AES-256 encryption of the hidden payload"
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text = "GPL-3.0" }
+license = { text = "GPL-3.0-only" }
 authors = [{ name = "khaled.s.haddad" }]
 keywords = ['steganography', 'lsb', 'exif', 'forensics', 'hidden-data', 'owlsec']
 classifiers = [
