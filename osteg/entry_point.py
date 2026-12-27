@@ -18,10 +18,13 @@ def main_guard():
     try:
         if len(sys.argv) > 1 and sys.argv[1] in ("--self-test", "-T"):
             sys.exit(run_self_test())
+        if len(sys.argv) > 1 and sys.argv[1] in ("--zw-hide", "--zw-reveal"):
+            from .cli import run_cli
+            sys.exit(run_cli(sys.argv[1:]))
         if len(sys.argv) > 1 and sys.argv[1] in ("-h", "--help"):
             banner(); show_help(); sys.exit(0)
         if len(sys.argv) > 1 and sys.argv[1] in ("-v", "--version"):
-            print("OSteg v1.0 — owlsec.org"); sys.exit(0)
+            print("OSteg 2.0.0 — owlsec.org"); sys.exit(0)
         main_menu()
     except KeyboardInterrupt:
         print(color("\n\n  [!] Interrupted by user. Exiting...\n", C.YELLOW))

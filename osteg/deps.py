@@ -15,7 +15,7 @@
 #
 #   Author  : khaled.s.haddad
 #   Website : owlsec.org
-#   Version : 1.0
+#   Version : 2.0.0
 #
 #   For educational and authorized use only.
 #   Part of the OwlSec OS security suite.

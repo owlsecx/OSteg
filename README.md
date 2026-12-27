@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/Category-OCipher-0a0a0a?style=flat-square&labelColor=b30000" alt="Category OCipher"/>
   <img src="https://img.shields.io/badge/License-GPL--3.0--only-0a0a0a?style=flat-square&labelColor=b30000" alt="License GPL-3.0-only"/>
   <img src="https://img.shields.io/badge/Python-3.8%2B-0a0a0a?style=flat-square&labelColor=b30000" alt="Python 3.8+"/>
-  <img src="https://img.shields.io/badge/Version-1.0-0a0a0a?style=flat-square&labelColor=b30000" alt="Version 1.0"/>
+  <img src="https://img.shields.io/badge/Version-2.0.0-0a0a0a?style=flat-square&labelColor=b30000" alt="Version 2.0.0"/>
 </p>
 
 <p align="center"><a href="https://owlsec.org"><b>owlsec.org</b></a></p>
@@ -29,6 +29,9 @@ OSteg is a professional steganography suite for hiding and recovering data acros
 - Zero-width-character and whitespace text steganography
 - DCT-JPEG embedding for lossy image formats
 - Combined hide-and-encrypt workflow to protect the embedded payload
+- **Scriptable zero-width text steg** — `--zw-hide --cover TEXT --message MSG` and
+  `--zw-reveal --text STEGO` hide/extract a secret in invisible characters (stdlib only,
+  no image libraries needed)
 - Interactive menu with optional readline tab-completion; uses PIL/piexif when available
 
 ---
